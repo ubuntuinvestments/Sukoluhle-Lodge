@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sukoluhle Lodge | Bed &amp; Breakfast in Empangeni</title>
+<meta name="description" content="Sukoluhle Lodge, Bed and Breakfast in Empangeni. Open 24 hours. Free Wi-Fi, secure back parking and smart TVs. 9 Moth Street, Empangeni.">
+<link rel="icon" href="images/logo-badge.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f32;--navy2:#12304b;--gold:#deab4b;--cream:#f6f0e2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--navy);color:var(--cream);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.pf{font-family:'Playfair Display',Georgia,serif}
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:8px 5vw;background:#0b1f32d9;backdrop-filter:blur(14px);border-bottom:1px solid #deab4b30}
+nav img{height:54px}
+nav ul{display:flex;gap:26px;list-style:none;font-size:11px;letter-spacing:3px}
+nav ul a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:15px 30px;border-radius:40px;font-size:11px;letter-spacing:3px;font-weight:700;transition:.3s;cursor:pointer;border:0}
+.b1{background:linear-gradient(135deg,#f0c978,var(--gold));color:#0b1f32;box-shadow:0 12px 30px #deab4b44}
+.b1:hover{transform:translateY(-3px)}
+.b2{border:1.5px solid var(--cream);color:var(--cream);background:none}.b2:hover{background:var(--cream);color:var(--navy)}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:30px;padding:110px 5vw 60px;position:relative;overflow:hidden;background:radial-gradient(circle at 80% 30%,#deab4b33,transparent 45%),radial-gradient(ellipse at 20% 100%,#1c4a73aa,transparent 60%),var(--navy)}
+.sun{position:absolute;right:-8vw;top:-12vh;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,#deab4b44,transparent 65%);animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.12);opacity:.7}}
+.hero>*{position:relative}
+.open{display:inline-flex;align-items:center;gap:10px;border:1px solid #deab4b66;padding:9px 18px;border-radius:30px;font-size:11px;letter-spacing:3px;margin-bottom:22px}
+.open i{width:9px;height:9px;border-radius:50%;background:#37d67a;box-shadow:0 0 12px #37d67a;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.3}}
+.hero h1{font-size:clamp(44px,6.6vw,92px);line-height:1;font-weight:800}
+.hero h1 i{color:var(--gold)}
+.hero p{max-width:480px;margin:22px 0 32px;line-height:1.9;color:#c7d2dc;font-weight:300}
+.stage{perspective:1400px;height:540px}
+.stack{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .2s ease-out}
+.ph{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 40px 70px #000b,0 0 0 6px var(--cream);background:#111}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.a{width:300px;height:400px;left:4%;top:60px;transform:translateZ(40px) rotateY(18deg) rotateZ(-4deg);animation:fl 7s ease-in-out infinite}
+.ph.b{width:250px;height:330px;right:2%;top:0;transform:translateZ(120px) rotateY(-16deg) rotateZ(5deg);animation:fl 8s ease-in-out -2s infinite}
+.ph.c{width:230px;height:300px;left:36%;bottom:0;transform:translateZ(200px) rotateY(-6deg) rotateZ(2deg);animation:fl 6s ease-in-out -4s infinite}
+@keyframes fl{50%{margin-top:-18px}}
+/* SECTIONS */
+section{padding:110px 5vw}
+.h{text-align:center;margin-bottom:54px}
+.h small{font-size:11px;letter-spacing:6px;color:var(--gold)}
+.h h2{font-size:clamp(34px,5vw,60px);margin-top:8px}
+.h p{max-width:540px;margin:12px auto 0;color:#a9b8c5;font-weight:300;line-height:1.8}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px;max-width:1150px;margin:auto;perspective:1200px}
+.pc{background:linear-gradient(160deg,#17405f,#0e2a42);border:1px solid #deab4b33;border-radius:18px;padding:34px 24px;text-align:center;box-shadow:0 26px 50px #0009;transition:transform .2s ease-out,border-color .3s;transform-style:preserve-3d}
+.pc:hover{border-color:var(--gold)}
+.pc small{letter-spacing:4px;font-size:10px;color:var(--gold)}
+.pc h3{font-size:22px;margin:12px 0 4px;transform:translateZ(30px)}
+.pc b{display:block;font-family:'Playfair Display',serif;font-size:50px;color:var(--gold);margin:12px 0;transform:translateZ(50px)}
+.pc.hot{background:linear-gradient(160deg,#deab4b,#b9892f);color:#0b1f32}.pc.hot small,.pc.hot b{color:#0b1f32}
+.pc a{display:inline-block;margin-top:10px;font-size:10px;letter-spacing:3px;font-weight:700;border:1.5px solid currentColor;padding:11px 20px;border-radius:30px}
+.pc a:hover{background:var(--cream);color:var(--navy);border-color:var(--cream)}
+/* RING */
+.rw{perspective:1700px;height:500px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ring{position:relative;width:220px;height:300px;transform-style:preserve-3d;animation:rot 45s linear infinite}
+.rw:hover .ring{animation-play-state:paused}
+@keyframes rot{to{transform:rotateY(360deg)}}
+.ring figure{position:absolute;inset:0;border-radius:14px;overflow:hidden;box-shadow:0 0 0 5px var(--cream),0 30px 50px #000b}
+.ring img{width:100%;height:100%;object-fit:cover}
+/* AMENITIES */
+.am{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;max-width:1100px;margin:auto}
+.am div{background:#ffffff0a;border:1px solid #ffffff14;border-radius:16px;padding:30px 20px;text-align:center;transition:.3s}
+.am div:hover{transform:translateY(-8px);border-color:var(--gold);box-shadow:0 20px 40px #0008}
+.am em{font-style:normal;font-size:38px;display:block;margin-bottom:12px}.am b{letter-spacing:2px;font-size:12px}.am p{font-size:12px;color:#a9b8c5;margin-top:8px;line-height:1.6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1100px;margin:auto}
+.tilt{perspective:1200px}.tilt img{width:100%;border-radius:18px;box-shadow:0 40px 70px #000c;transition:transform .2s ease-out}
+.split p{line-height:2;color:#c7d2dc;font-weight:300;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;max-width:1050px;margin:auto}
+.c{background:linear-gradient(160deg,#17405f,#0e2a42);border:1px solid #deab4b26;border-radius:16px;padding:30px;text-align:center}
+.c em{font-style:normal;font-size:32px;display:block;margin-bottom:10px}.c small{font-size:10px;letter-spacing:4px;color:var(--gold)}.c p{margin-top:10px;line-height:1.7}
+footer{text-align:center;padding:44px 5vw;font-size:11px;letter-spacing:3px;color:#7f93a5;border-top:1px solid #ffffff12}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;background:#25d366;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 10px 25px #000a}
+.rv{opacity:0;transform:translateY(40px);transition:1s}.rv.s{opacity:1;transform:none}
+@media(max-width:860px){nav ul{display:none}.hero,.split{grid-template-columns:1fr}.stage{height:450px;transform:scale(.8);margin-top:-30px}.rw{height:400px}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#home"><img src="images/logo.png" alt="Sukoluhle Lodge"></a>
+  <ul><li><a href="#rates">RATES</a></li><li><a href="#rooms">ROOMS</a></li><li><a href="#perks">AMENITIES</a></li><li><a href="#contact">CONTACT</a></li></ul>
+  <a class="btn b1" href="tel:+27833121309">CALL NOW</a>
+</nav>
+
+<header class="hero" id="home">
+  <div class="sun"></div>
+  <div>
+    <div class="open"><i></i>OPEN 24 HOURS</div>
+    <h1>Rest easy<br>in the heart of<br><i>Empangeni.</i></h1>
+    <p>Sukoluhle Lodge is a clean, comfortable bed and breakfast with free Wi-Fi, smart TVs and secure back parking. Book a few hours, a day rest or a full night.</p>
+    <div class="row"><a class="btn b1" href="https://wa.me/27833121309?text=Hi%20Sukoluhle%20Lodge%2C%20I%27d%20like%20to%20book%20a%20room." target="_blank" rel="noopener">BOOK ON WHATSAPP</a><a class="btn b2" href="#rates">VIEW RATES</a></div>
+  </div>
+  <div class="stage" id="stage"><div class="stack" id="stack">
+    <div class="ph a"><img src="images/room-window-bed.jpg" alt="Comfortable double bed"></div>
+    <div class="ph b"><img src="images/room-wardrobe-bed.jpg" alt="Bedroom with wardrobe"></div>
+    <div class="ph c"><img src="images/tv-corner.jpg" alt="Smart TV, fridge and kettle"></div>
+  </div></div>
+</header>
+
+<section id="rates" style="background:linear-gradient(#0b1f32,#0e2a42)">
+  <div class="h"><small>SIMPLE, HONEST PRICING</small><h2>Our Rates</h2><p>Pick the stay that suits you. All rooms include free Wi-Fi and secure back parking.</p></div>
+  <div class="prices rv">
+    <div class="pc tilt3"><small>SHORT STAY</small><h3>1 Hour</h3><b>R100</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20the%201%20hour%20stay%20(R100)." target="_blank" rel="noopener">BOOK</a></div>
+    <div class="pc tilt3"><small>SHORT STAY</small><h3>2 Hours</h3><b>R150</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20the%202%20hour%20stay%20(R150)." target="_blank" rel="noopener">BOOK</a></div>
+    <div class="pc tilt3"><small>SHORT STAY</small><h3>3 Hours</h3><b>R200</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20the%203%20hour%20stay%20(R200)." target="_blank" rel="noopener">BOOK</a></div>
+    <div class="pc tilt3"><small>DAYTIME</small><h3>Day Rest</h3><b>R300</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20a%20Day%20Rest%20(R300)." target="_blank" rel="noopener">BOOK</a></div>
+    <div class="pc hot tilt3"><small>OVERNIGHT</small><h3>1 Night</h3><b>R300</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20to%20book%201%20night%20(R300)." target="_blank" rel="noopener">BOOK</a></div>
+    <div class="pc hot tilt3"><small>OVERNIGHT</small><h3>Ensuite Night</h3><b>R400</b><a href="https://wa.me/27833121309?text=Hi%2C%20I%27d%20like%20the%20ensuite%20room%20for%201%20night%20(R400)." target="_blank" rel="noopener">BOOK</a></div>
+  </div>
+</section>
+
+<section id="rooms" style="background:radial-gradient(ellipse at center,#1a4467,var(--navy) 70%)">
+  <div class="h"><small>TAKE A LOOK INSIDE</small><h2>Rooms &amp; Bathrooms</h2><p>Hover to pause the carousel.</p></div>
+  <div class="rw"><div class="ring" id="ring">
+    <figure><img src="images/room-window-bed.jpg" alt="Bedroom with window"></figure>
+    <figure><img src="images/room-wardrobe-bed.jpg" alt="Bedroom with wardrobe"></figure>
+    <figure><img src="images/tv-corner.jpg" alt="TV corner"></figure>
+    <figure><img src="images/lounge-corner.jpg" alt="Lounge corner"></figure>
+    <figure><img src="images/ensuite-bathroom.jpg" alt="Ensuite bathroom"></figure>
+    <figure><img src="images/bathroom-bath.jpg" alt="Bathroom with bath"></figure>
+    <figure><img src="images/toilet.jpg" alt="Toilet"></figure>
+  </div></div>
+</section>
+
+<section id="perks">
+  <div class="h"><small>EVERYTHING YOU NEED</small><h2>Comfort Included</h2></div>
+  <div class="am rv">
+    <div><em>📶</em><b>FREE WI-FI</b><p>Stay connected at no extra cost.</p></div>
+    <div><em>📺</em><b>SMART TVs</b><p>Wall-mounted TV in every room.</p></div>
+    <div><em>🚗</em><b>SECURE PARKING</b><p>Safe back parking for guests.</p></div>
+    <div><em>🕒</em><b>OPEN 24 HOURS</b><p>Arrive any time, day or night.</p></div>
+    <div><em>☕</em><b>KETTLE &amp; FRIDGE</b><p>Make tea and keep drinks cold.</p></div>
+    <div><em>🌬️</em><b>FAN &amp; AIRCON</b><p>Stay cool in comfort.</p></div>
+  </div>
+</section>
+
+<section style="background:#0e2a42">
+  <div class="split rv">
+    <div class="tilt"><img id="t1" src="images/ensuite-bathroom.jpg" alt="Ensuite bathroom"></div>
+    <div>
+      <div class="h" style="text-align:left;margin:0 0 18px"><small>WHY GUESTS CHOOSE US</small><h2>Clean. Quiet. Convenient.</h2></div>
+      <p>Sukoluhle Lodge offers neat rooms with fresh white linen, rolled towels and tiled floors, in a quiet Empangeni street close to the town centre.</p>
+      <p>Whether you need a short rest, a day room or a night away, we make it easy with flexible rates and friendly service.</p>
+      <a class="btn b1" href="https://wa.me/27833121309" target="_blank" rel="noopener">CHAT TO US</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="h"><small>FIND US</small><h2>Visit Sukoluhle Lodge</h2></div>
+  <div class="cards rv">
+    <div class="c"><em>📍</em><small>ADDRESS</small><p>9 Moth Street, Empangeni, 3880</p></div>
+    <div class="c"><em>📞</em><small>PHONE / WHATSAPP</small><p><a href="tel:+27833121309">083 312 1309</a></p></div>
+    <div class="c"><em>🕒</em><small>HOURS</small><p>Open 24 hours</p></div>
+  </div>
+  <div class="row" style="justify-content:center;margin-top:44px">
+    <a class="btn b1" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sukoluhle+Lodge+9+Moth+Street+Empangeni+3880">GET DIRECTIONS</a>
+    <a class="btn b2" href="tel:+27833121309">CALL NOW</a>
+  </div>
+</section>
+
+<footer>© <span id="yr"></span> SUKOLUHLE LODGE · 9 MOTH STREET, EMPANGENI</footer>
+<a class="wa" href="https://wa.me/27833121309" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+/* 3D ring placement */
+const figs=[...document.querySelectorAll('#ring figure')],n=figs.length;
+function place(){const w=innerWidth<860?150:220,r=Math.round((w/2)/Math.tan(Math.PI/n))+60;
+  const ring=document.getElementById('ring');ring.style.width=w+'px';ring.style.height=(w*1.36)+'px';
+  figs.forEach((f,i)=>f.style.transform=`rotateY(${i*360/n}deg) translateZ(${r}px)`)}
+place();addEventListener('resize',place);
+/* hero parallax */
+const st=document.getElementById('stage'),sk=document.getElementById('stack');
+st.addEventListener('mousemove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;sk.style.transform=`rotateY(${x*18}deg) rotateX(${-y*14}deg)`});
+st.addEventListener('mouseleave',()=>sk.style.transform='');
+/* card + image tilt */
+function tilt(el,k){el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`rotateY(${x*k}deg) rotateX(${-y*k}deg)`});el.addEventListener('mouseleave',()=>el.style.transform='')}
+document.querySelectorAll('.tilt3').forEach(c=>tilt(c,16));tilt(document.getElementById('t1'),14);
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('s')),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+      </html>
